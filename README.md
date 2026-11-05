@@ -1,6 +1,6 @@
 # databricks_nfl
 
-A collection of Databricks assets and Genie Code skills for NFL and fantasy football analytics, covering pipeline conventions, job reporting, and analysis output standards.
+A Databricks project for NFL and fantasy football analytics, containing Lakeflow pipeline definitions, Genie Code skills, and analysis notebooks. Covers weekly stats ingestion, strength-of-schedule modeling, player injury-risk profiling, and draft board analysis — with automated Slack notifications for pipeline events. All data lands in the Unity Catalog schema `kyle_gilbreath.nfl_fantasy_football`.
 
 Remote: [github.com/kylegilbreath/databricks_nfl](https://github.com/kylegilbreath/databricks_nfl)
 
